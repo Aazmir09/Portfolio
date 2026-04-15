@@ -1,0 +1,608 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div id="progress-bar"></div>
+<div id="cursor-glow"></div>
+ 
+<!-- ══════════════ NAVBAR ══════════════ -->
+<nav id="navbar">
+  <div class="nav-logo">Aazmir<span>.</span>dev</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact" class="btn-nav">Hire Me</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+ 
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about"        class="mobile-link">About</a>
+  <a href="#skills"       class="mobile-link">Skills</a>
+  <a href="#projects"     class="mobile-link">Projects</a>
+  <a href="#services"     class="mobile-link">Services</a>
+  <a href="#testimonials" class="mobile-link">Reviews</a>
+  <a href="#contact"      class="mobile-link">Contact</a>
+</div>
+ 
+<!-- ══════════════ HERO ══════════════ -->
+<section id="hero">
+  <div class="bg-grid"></div>
+  <div class="bg-glow" style="width:600px;height:600px;background:rgba(0,229,255,.055);top:-100px;right:-100px;"></div>
+  <div class="bg-glow" style="width:400px;height:400px;background:rgba(124,58,237,.07);bottom:-80px;left:-60px;"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-tag reveal"><span class="dot"></span>Available for freelance work</div>
+        <h1 class="hero-name reveal" style="transition-delay:.1s">
+          <span class="line">Hello, I'm</span>
+          <span class="line accent">Aazmir Rashid</span>
+        </h1>
+        <div class="hero-type-wrap reveal" style="transition-delay:.2s">
+          <span id="typed-text"></span><span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-desc reveal" style="transition-delay:.3s">
+          I craft beautiful, fast, and responsive web experiences with clean code and modern tooling. Passionate about turning ideas into pixel-perfect reality.
+        </p>
+        <div class="hero-ctas reveal" style="transition-delay:.4s">
+          <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View My Work</a>
+          <a href="#contact"  class="btn-secondary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+        </div>
+        <div class="hero-stats reveal" style="transition-delay:.5s">
+          <div><div class="stat-num">10+</div><div class="stat-label">Projects Done</div></div>
+          <div><div class="stat-num">2+</div><div class="stat-label">Years Coding</div></div>
+          <div><div class="stat-num">100%</div><div class="stat-label">Passion</div></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal" style="transition-delay:.3s">
+        <div class="hero-avatar-wrap">
+          <div class="hero-ring2"></div>
+          <div class="hero-ring"></div>
+          <div class="hero-avatar"><img src="images/image1.jpeg" alt=""></div>
+          <div class="float-badge b1"><i class="fab fa-react"></i> React.js</div>
+          <div class="float-badge b2"><i class="fas fa-star" style="color:#f59e0b"></i> Clean Code</div>
+          <div class="float-badge b3"><i class="fab fa-html5" style="color:#e34f26"></i> HTML5</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ══════════════ ABOUT ══════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <div class="about-img-wrap">
+          <div class="about-img"><img src="images/image1.jpeg" alt=""></div>
+          <div class="about-img-card">
+            <div class="num">2+</div>
+            <p>Years of Experience</p>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Turning <em>ideas</em> into<br>digital reality</h2>
+        <div class="about-text">
+          <p>I'm a frontend developer with a strong command of HTML, CSS, JavaScript, and React.js. I love building clean, responsive interfaces that feel smooth and look great on every device.</p>
+          <p>Currently levelling up my Tailwind CSS skills and exploring modern component-based design patterns. I believe great software is built at the intersection of technical skill and thoughtful design — and I'm always pushing to improve both.</p>
+        </div>
+        <div class="about-tags">
+          <span class="about-tag">Problem Solver</span>
+          <span class="about-tag">UI Enthusiast</span>
+          <span class="about-tag">Responsive Design</span>
+          <span class="about-tag">Component Thinking</span>
+          <span class="about-tag">Fast Learner</span>
+          <span class="about-tag">Detail Oriented</span>
+          <span class="about-tag">Open to Work</span>
+        </div>
+        <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="#contact" class="btn-primary"><i class="fas fa-download"></i> Download CV</a>
+          <a href="#contact" class="btn-secondary"><i class="fas fa-comments"></i> Let's Talk</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ══════════════ SKILLS ══════════════ -->
+<section id="skills">
+  <div class="container">
+    <div class="skills-header">
+      <div class="section-label reveal">Technical Skills</div>
+      <h2 class="section-title reveal" style="transition-delay:.1s">My <em>expertise</em> &amp; toolset</h2>
+      <p class="reveal" style="transition-delay:.2s">Core technologies I use to build modern, responsive web applications from scratch.</p>
+    </div>
+    <div class="skills-grid" id="skillsGrid"></div>
+    <div class="skills-more reveal">
+      <span class="skill-pill">Responsive Design</span>
+      <span class="skill-pill">Flexbox &amp; Grid</span>
+      <span class="skill-pill">DOM Manipulation</span>
+      <span class="skill-pill">React Hooks</span>
+      <span class="skill-pill">Component Architecture</span>
+      <span class="skill-pill">Git &amp; GitHub</span>
+      <span class="skill-pill">Utility-First CSS</span>
+      <span class="skill-pill">Form Validation</span>
+      <span class="skill-pill">NPM / Yarn</span>
+      <span class="skill-pill">VS Code</span>
+    </div>
+  </div>
+</section>
+ 
+<!-- ══════════════ PROJECTS ══════════════ -->
+<section id="projects">
+  <div class="container">
+    <div class="projects-header">
+      <div class="section-label reveal">Portfolio</div>
+      <h2 class="section-title reveal" style="transition-delay:.1s">Featured <em>projects</em></h2>
+      <div class="projects-tabs reveal" style="transition-delay:.2s">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="web">Web App</button>
+        <button class="tab" data-filter="ui">UI / Landing</button>
+        <button class="tab" data-filter="react">React</button>
+      </div>
+    </div>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </div>
+</section>
+ 
+<!-- ══════════════ SERVICES ══════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header">
+      <div class="section-label reveal">What I Offer</div>
+      <h2 class="section-title reveal" style="transition-delay:.1s">Services I <em>provide</em></h2>
+      <p class="reveal" style="transition-delay:.2s">End-to-end frontend solutions tailored to make your product shine on every screen.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+ 
+<!-- ══════════════ TESTIMONIALS ══════════════ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="testimonials-header">
+      <div class="section-label reveal">Testimonials</div>
+      <h2 class="section-title reveal" style="transition-delay:.1s">What <em>clients</em> say</h2>
+    </div>
+    <div class="testimonials-grid" id="testimonialsGrid"></div>
+  </div>
+</section>
+ 
+<!-- ══════════════ CONTACT ══════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="section-label reveal">Contact</div>
+        <h2 class="section-title reveal" style="transition-delay:.1s">Let's <em>build</em> something<br>great together</h2>
+        <p class="contact-info reveal" style="transition-delay:.2s">Have a project in mind? I'd love to hear about it. Send me a message and let's make something amazing.</p>
+        <div class="contact-items reveal" style="transition-delay:.3s">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-item-text">aazmirrashid122@gmail.com<span>Email me anytime</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-item-text">0331-8914343<span>Mon – Fri, 9am – 6pm</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-item-text">Karachi, Pakistan<span>Open to remote work</span></div>
+          </div>
+        </div>
+        <div class="social-row reveal" style="transition-delay:.4s">
+          <a href="#" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="CodePen"><i class="fab fa-codepen"></i></a>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="contact-form">
+          <div id="formInner">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name *</label>
+                <input type="text" id="fname" placeholder="First Name" />
+                <div class="field-error" id="fnameErr">Please enter your first name.</div>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Last Name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="femail">Email Address *</label>
+              <input type="email" id="femail" placeholder="you@example.com" />
+              <div class="field-error" id="emailErr">Please enter a valid email.</div>
+            </div>
+            <div class="form-group">
+              <label for="fsubject">Subject *</label>
+              <input type="text" id="fsubject" placeholder="Project Inquiry" />
+              <div class="field-error" id="subjectErr">Please enter a subject.</div>
+            </div>
+            <div class="form-group">
+              <label for="fmessage">Message *</label>
+              <textarea id="fmessage" placeholder="Tell me about your project..."></textarea>
+              <div class="field-error" id="messageErr">Message must be at least 10 characters.</div>
+            </div>
+            <button class="form-submit" id="formSubmit" onclick="handleSubmit()">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out. I'll get back to you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">Aazmir<span>.</span>dev</div>
+        <p>Building fast, beautiful, and responsive web experiences - one component at a time.</p>
+        <div class="footer-socials-row">
+          <a href="#" class="footer-social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="footer-social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="footer-social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">React Apps</a></li>
+          <li><a href="#services">Tailwind CSS</a></li>
+          <li><a href="#services">Responsive Design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><a href="mailto:aazmirrashid122@gmail.com">aazmirrashid122@gmail.com</a></li>
+          <li><a href="tel:+923318914343">0331-8914343</a></li>
+          <li><a href="#contact">Karachi, Pakistan</a></li>
+          <li><a href="#contact">Hire Me</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Aazmir.dev</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+ 
+<a href="#" class="back-top" id="backTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</a>
+ 
+<!-- ══════════════ JAVASCRIPT ══════════════ -->
+<script>
+/* ─── Cursor Glow ─── */
+const glow = document.getElementById('cursor-glow');
+document.addEventListener('mousemove', e => {
+  glow.style.left = e.clientX + 'px';
+  glow.style.top  = e.clientY + 'px';
+});
+ 
+/* ─── Scroll Progress Bar ─── */
+const progressBar = document.getElementById('progress-bar');
+window.addEventListener('scroll', () => {
+  const scrolled = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+  progressBar.style.width = scrolled + '%';
+});
+ 
+/* ─── Navbar & Back-to-Top ─── */
+const navbar = document.getElementById('navbar');
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 20);
+  backTop.classList.toggle('show', window.scrollY > 400);
+});
+ 
+/* ─── Hamburger Menu ─── */
+const ham = document.getElementById('hamburger');
+const mob = document.getElementById('mobileMenu');
+ham.addEventListener('click', () => {
+  ham.classList.toggle('open');
+  mob.classList.toggle('open');
+  document.body.style.overflow = mob.classList.contains('open') ? 'hidden' : '';
+});
+document.querySelectorAll('.mobile-link').forEach(a => {
+  a.addEventListener('click', () => {
+    ham.classList.remove('open');
+    mob.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+ 
+/* ─── Typed Text Effect ─── */
+const roles = [
+  'Frontend Developer',
+  'React.js Developer',
+  'HTML & CSS Specialist',
+  'JavaScript Developer'
+];
+let ri = 0, ci = 0, deleting = false;
+const typedEl = document.getElementById('typed-text');
+function typeLoop() {
+  const cur = roles[ri];
+  if (!deleting) {
+    typedEl.textContent = cur.slice(0, ++ci);
+    if (ci === cur.length) { deleting = true; setTimeout(typeLoop, 1800); return; }
+  } else {
+    typedEl.textContent = cur.slice(0, --ci);
+    if (ci === 0) { deleting = false; ri = (ri + 1) % roles.length; }
+  }
+  setTimeout(typeLoop, deleting ? 55 : 90);
+}
+typeLoop();
+ 
+/* ─── Skills Data ─── */
+const skills = [
+  { name: 'HTML5',        faClass: 'fab fa-html5',    color: '#e34f26', pct: 90 },
+  { name: 'CSS3',         faClass: 'fab fa-css3-alt', color: '#1572b6', pct: 85 },
+  { name: 'JavaScript',   faClass: 'fab fa-js',        color: '#f7df1e', pct: 75 },
+  { name: 'React.js',     faClass: 'fab fa-react',     color: '#61dafb', pct: 35 },
+  { name: 'Tailwind CSS', faClass: 'fab fa-css3',      color: '#38bdf8', pct: 28 },
+];
+const skillsGrid = document.getElementById('skillsGrid');
+skills.forEach((s, i) => {
+  const card = document.createElement('div');
+  card.className = 'skill-card reveal';
+  card.style.transitionDelay = (i * 0.1) + 's';
+  card.innerHTML = `
+    <span class="skill-icon" style="color:${s.color}"><i class="${s.faClass}"></i></span>
+    <div class="skill-name">${s.name}</div>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-pct="${s.pct}"></div></div>
+    <div class="skill-pct">${s.pct}%</div>`;
+  skillsGrid.appendChild(card);
+});
+ 
+/* ─── Projects Data ─── */
+const projects = [
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#0e2240,#0e1420)',
+    title: 'ShopEasy — E-Commerce UI', category: 'ui',
+    tags: ['HTML','CSS','JavaScript'],
+    desc: 'A fully responsive e-commerce storefront with product cards, cart UI, and smooth hover animations.',
+    stars: 124, demo: '#', code: '#'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#0d2030,#0e1420)',
+    title: 'TaskBoard — React App', category: 'react',
+    tags: ['React.js','CSS Modules','Hooks'],
+    desc: 'A drag-and-drop task manager built in React with local state management and dynamic rendering.',
+    stars: 87, demo: '#', code: '#'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#1a0e30,#0e1420)',
+    title: 'Portfolio Website', category: 'ui',
+    tags: ['HTML','CSS','JavaScript'],
+    desc: 'A sleek personal portfolio with smooth scroll animations, dark theme, and mobile-first layout.',
+    stars: 210, demo: '#', code: '#'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#201408,#0e1420)',
+    title: 'FoodOrder — Landing Page', category: 'ui',
+    tags: ['HTML','Tailwind CSS','JS'],
+    desc: 'A modern food delivery landing page with hero section, menu cards, and order CTA using Tailwind.',
+    stars: 65, demo: '#', code: '#'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#081a20,#0e1420)',
+    title: 'WeatherNow — Web App', category: 'web',
+    tags: ['JavaScript','CSS3','API'],
+    desc: 'A weather app using a public API with real-time data, animated icons, and location search.',
+    stars: 98, demo: '#', code: '#'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#0a1a10,#0e1420)',
+    title: 'QuizApp — React', category: 'react',
+    tags: ['React.js','useState','CSS'],
+    desc: 'An interactive quiz application built with React hooks, score tracking, and animated transitions.',
+    stars: 73, demo: '#', code: '#'
+  },
+];
+const projectsGrid = document.getElementById('projectsGrid');
+function renderProjects(filter) {
+  projectsGrid.innerHTML = '';
+  projects
+    .filter(p => filter === 'all' || p.category === filter)
+    .forEach((p, i) => {
+      const card = document.createElement('div');
+      card.className = 'project-card reveal';
+      card.style.transitionDelay = (i * 0.1) + 's';
+      card.innerHTML = `
+        <div class="project-thumb" style="background:${p.bg}">
+          <span style="position:relative;z-index:1;font-size:3.5rem">${p.emoji}</span>
+          <div class="overlay">
+            <a href="${p.demo}" class="overlay-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            <a href="${p.code}" class="overlay-btn" title="Source Code"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">${p.tags.map(t => `<span class="project-tag">${t}</span>`).join('')}</div>
+          <div class="project-title">${p.title}</div>
+          <p class="project-desc">${p.desc}</p>
+        </div>
+        <div class="project-footer">
+          <div class="project-links">
+            <a href="${p.demo}" class="proj-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            <a href="${p.code}" class="proj-link"><i class="fab fa-github"></i> Code</a>
+          </div>
+          <div class="project-stars"><i class="fas fa-star"></i> ${p.stars}</div>
+        </div>`;
+      projectsGrid.appendChild(card);
+    });
+  observeReveal();
+}
+renderProjects('all');
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    renderProjects(tab.dataset.filter);
+  });
+});
+ 
+/* ─── Services Data ───
+   Order: Web Dev → React → Tailwind CSS → Code Review → Responsive Design
+   (UI/UX Design removed; Tailwind + Code Review sit in the middle)
+─── */
+const services = [
+  {
+    iconPre: 'fas', icon: 'fa-laptop-code', title: 'Web Development',
+    desc: 'Clean, fast, and responsive websites built from scratch using HTML, CSS, and JavaScript.',
+    items: ['Semantic HTML5 markup', 'Custom CSS & animations', 'Vanilla JS interactivity']
+  },
+  {
+    iconPre: 'fab', icon: 'fa-react', title: 'React Development',
+    desc: 'Scalable single-page applications using React.js with reusable component architecture.',
+    items: ['Component-based UI', 'React Hooks & state', 'API integration']
+  },
+  {
+    iconPre: 'fas', icon: 'fa-wind', title: 'Tailwind CSS Styling',
+    desc: 'Rapid utility-first styling with Tailwind CSS for consistent, clean designs.',
+    items: ['Utility class layouts', 'Custom design tokens', 'Dark mode support']
+  },
+  {
+    iconPre: 'fas', icon: 'fa-code-branch', title: 'Code Review & Help',
+    desc: 'Peer code review, debugging, and mentoring for beginner to intermediate developers.',
+    items: ['Bug fixing & debugging', 'Code optimization', 'Best practices guidance']
+  },
+  {
+    iconPre: 'fas', icon: 'fa-mobile-alt', title: 'Responsive Design',
+    desc: 'Mobile-first layouts that look pixel-perfect on phones, tablets, and desktops.',
+    items: ['Flexbox & CSS Grid', 'Media queries', 'Cross-browser testing']
+  },
+];
+const servicesGrid = document.getElementById('servicesGrid');
+services.forEach((s, i) => {
+  const card = document.createElement('div');
+  card.className = 'service-card reveal';
+  card.style.transitionDelay = (i * 0.1) + 's';
+  card.innerHTML = `
+    <div class="service-icon"><i class="${s.iconPre} ${s.icon}"></i></div>
+    <div class="service-title">${s.title}</div>
+    <p class="service-desc">${s.desc}</p>
+    <ul class="service-list">${s.items.map(it => `<li>${it}</li>`).join('')}</ul>`;
+  servicesGrid.appendChild(card);
+});
+ 
+/* ─── Testimonials Data ─── */
+const testimonials = [
+  {
+    stars: 5, initials: 'SA', text: 'Aazmir delivered a stunning landing page for our startup. The attention to detail and responsiveness were exactly what we needed. Will definitely hire again!',
+    name: 'Shayan Asif', role: 'Startup Founder, Techwon'
+  },
+  {
+    stars: 5, initials: 'MR', text: 'The React dashboard Aazmir built for us is incredibly smooth and well-structured. Clean code, great communication, and delivered on time.',
+    name: 'Mohammed Raza', role: 'Product Manager, DataFlow'
+  },
+  {
+    stars: 5, initials: 'SA', text: 'Aazmir redesigned our company website and the result was phenomenal. Modern, fast, and works perfectly on mobile. Highly recommended!',
+    name: 'Sameer Ahmed', role: 'Marketing Director, BrightBrand'
+  },
+];
+const testimonialsGrid = document.getElementById('testimonialsGrid');
+testimonials.forEach((t, i) => {
+  const card = document.createElement('div');
+  card.className = 'testimonial-card reveal';
+  card.style.transitionDelay = (i * 0.15) + 's';
+  card.innerHTML = `
+    <div class="testimonial-stars">${'★'.repeat(t.stars)}</div>
+    <p class="testimonial-text">"${t.text}"</p>
+    <div class="testimonial-author">
+      <div class="testimonial-avatar">${t.initials}</div>
+      <div>
+        <div class="testimonial-name">${t.name}</div>
+        <div class="testimonial-role">${t.role}</div>
+      </div>
+    </div>`;
+  testimonialsGrid.appendChild(card);
+});
+ 
+/* ─── Intersection Observer (Reveal + Skill Bars) ─── */
+function observeReveal() {
+  const els = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        const bar = e.target.querySelector('.skill-bar');
+        if (bar) bar.style.width = bar.dataset.pct + '%';
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  els.forEach(el => obs.observe(el));
+}
+observeReveal();
+ 
+/* ─── Form Validation ─── */
+function validateField(id, errId, checkFn) {
+  const el  = document.getElementById(id);
+  const err = document.getElementById(errId);
+  const ok  = checkFn(el.value.trim());
+  el.classList.toggle('error', !ok);
+  err.classList.toggle('show', !ok);
+  return ok;
+}
+function handleSubmit() {
+  const v1 = validateField('fname',    'fnameErr',   v => v.length > 0);
+  const v2 = validateField('femail',   'emailErr',   v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+  const v3 = validateField('fsubject', 'subjectErr', v => v.length > 2);
+  const v4 = validateField('fmessage', 'messageErr', v => v.length >= 10);
+  if (v1 && v2 && v3 && v4) {
+    const btn = document.getElementById('formSubmit');
+    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+    btn.disabled = true;
+    setTimeout(() => {
+      document.getElementById('formInner').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    }, 1800);
+  }
+}
+['fname','femail','fsubject','fmessage'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener('input', () => el.classList.remove('error'));
+});
+</script>
+</body>
+</html>

@@ -9,7 +9,567 @@
 </head>
 <body>
 <div id="progress-bar"></div>
+<div id="cursor-glow"></div><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div id="progress-bar"></div>
 <div id="cursor-glow"></div>
+<nav id="navbar">
+  <div class="nav-logo">Aazmir<span>.</span>dev</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact" class="btn-nav">Hire Me</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#skills" class="mobile-link">Skills</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#services" class="mobile-link">Services</a>
+  <a href="#testimonials" class="mobile-link">Reviews</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+<section id="hero">
+  <div class="bg-grid"></div>
+  <div class="bg-glow" style="width:600px;height:600px;background:rgba(0,229,255,.055);top:-100px;right:-100px;"></div>
+  <div class="bg-glow" style="width:400px;height:400px;background:rgba(124,58,237,.07);bottom:-80px;left:-60px;"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-tag reveal"><span class="dot"></span>Available for freelance work</div>
+        <h1 class="hero-name reveal" style="transition-delay:.1s">
+          <span class="line">Hello, I'm</span>
+          <span class="line accent">Aazmir Rashid</span>
+        </h1>
+        <div class="hero-type-wrap reveal" style="transition-delay:.2s">
+          <span id="typed-text"></span><span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-desc reveal" style="transition-delay:.3s">
+          I craft beautiful, fast, and responsive web experiences with clean code and modern tooling. Passionate about turning ideas into pixel-perfect reality.
+        </p>
+        <div class="hero-ctas reveal" style="transition-delay:.4s">
+          <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View My Work</a>
+          <a href="#contact" class="btn-secondary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+        </div>
+        <div class="hero-stats reveal" style="transition-delay:.5s">
+          <div><div class="stat-num">10+</div><div class="stat-label">Projects Done</div></div>
+          <div><div class="stat-num">2+</div><div class="stat-label">Years Coding</div></div>
+          <div><div class="stat-num">100%</div><div class="stat-label">Passion</div></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal" style="transition-delay:.3s">
+        <div class="hero-avatar-wrap">
+          <div class="hero-ring2"></div>
+          <div class="hero-ring"></div>
+          <div class="hero-avatar"><img src="images/image1.jpeg" alt=""></div>
+          <div class="float-badge b1"><i class="fab fa-react"></i> React.js</div>
+          <div class="float-badge b2"><i class="fas fa-star" style="color:#f59e0b"></i> Clean Code</div>
+          <div class="float-badge b3"><i class="fab fa-html5" style="color:#e34f26"></i> HTML5</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <div class="about-img-wrap">
+          <div class="about-img"><img src="images/image1.jpeg" alt=""></div>
+          <div class="about-img-card">
+            <div class="num">2+</div>
+            <p>Years of Experience</p>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Turning <em>ideas</em> into<br>digital reality</h2>
+        <div class="about-text">
+          <p>I'm a frontend developer with a strong command of HTML, CSS, JavaScript, and React.js. I love building clean, responsive interfaces that feel smooth and look great on every device.</p>
+          <p>Currently levelling up my Tailwind CSS skills and exploring modern component-based design patterns. I believe great software is built at the intersection of technical skill and thoughtful design &mdash; and I'm always pushing to improve both.</p>
+        </div>
+        <div class="about-tags">
+          <span class="about-tag">Problem Solver</span>
+          <span class="about-tag">UI Enthusiast</span>
+          <span class="about-tag">Responsive Design</span>
+          <span class="about-tag">Component Thinking</span>
+          <span class="about-tag">Fast Learner</span>
+          <span class="about-tag">Detail Oriented</span>
+          <span class="about-tag">Open to Work</span>
+        </div>
+        <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="#contact" class="btn-primary"><i class="fas fa-download"></i> Download CV</a>
+          <a href="#contact" class="btn-secondary"><i class="fas fa-comments"></i> Let's Talk</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="skills">
+  <div class="container">
+    <div class="skills-header">
+      <div class="section-label reveal">Technical Skills</div>
+      <h2 class="section-title reveal" style="transition-delay:.1s">My <em>expertise</em> &amp; toolset</h2>
+      <p class="reveal" style="transition-delay:.2s">Core technologies I use to build modern, responsive web applications from scratch.</p>
+    </div>
+    <div class="skills-grid" id="skillsGrid"></div>
+    <div class="skills-more reveal">
+      <span class="skill-pill">Responsive Design</span>
+      <span class="skill-pill">Flexbox &amp; Grid</span>
+      <span class="skill-pill">DOM Manipulation</span>
+      <span class="skill-pill">React Hooks</span>
+      <span class="skill-pill">Component Architecture</span>
+      <span class="skill-pill">Git &amp; GitHub</span>
+      <span class="skill-pill">Utility-First CSS</span>
+      <span class="skill-pill">Form Validation</span>
+      <span class="skill-pill">NPM / Yarn</span>
+      <span class="skill-pill">VS Code</span>
+    </div>
+  </div>
+</section>
+<section id="projects">
+  <div class="container">
+    <div class="projects-header">
+      <div class="section-label reveal">Portfolio</div>
+      <h2 class="section-title reveal" style="transition-delay:.1s">Featured <em>projects</em></h2>
+      <div class="projects-tabs reveal" style="transition-delay:.2s">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="web">Web App</button>
+        <button class="tab" data-filter="ui">UI / Landing</button>
+        <button class="tab" data-filter="react">React</button>
+      </div>
+    </div>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </div>
+</section>
+<section id="services">
+  <div class="container">
+    <div class="services-header">
+      <div class="section-label reveal">What I Offer</div>
+      <h2 class="section-title reveal" style="transition-delay:.1s">Services I <em>provide</em></h2>
+      <p class="reveal" style="transition-delay:.2s">End-to-end frontend solutions tailored to make your product shine on every screen.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+<section id="testimonials">
+  <div class="container">
+    <div class="testimonials-header">
+      <div class="section-label reveal">Testimonials</div>
+      <h2 class="section-title reveal" style="transition-delay:.1s">What <em>clients</em> say</h2>
+    </div>
+    <div class="testimonials-grid" id="testimonialsGrid"></div>
+  </div>
+</section>
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="section-label reveal">Contact</div>
+        <h2 class="section-title reveal" style="transition-delay:.1s">Let's <em>build</em> something<br>great together</h2>
+        <p class="contact-info reveal" style="transition-delay:.2s">Have a project in mind? I'd love to hear about it. Send me a message and let's make something amazing.</p>
+        <div class="contact-items reveal" style="transition-delay:.3s">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-item-text">aazmirrashid122@gmail.com<span>Email me anytime</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-item-text">0331-8914343<span>Mon &ndash; Fri, 9am &ndash; 6pm</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-item-text">Karachi, Pakistan<span>Open to remote work</span></div>
+          </div>
+        </div>
+        <div class="social-row reveal" style="transition-delay:.4s">
+          <a href="#" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="CodePen"><i class="fab fa-codepen"></i></a>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="contact-form">
+          <div id="formInner">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name *</label>
+                <input type="text" id="fname" placeholder="First Name" />
+                <div class="field-error" id="fnameErr">Please enter your first name.</div>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Last Name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="femail">Email Address *</label>
+              <input type="email" id="femail" placeholder="you@example.com" />
+              <div class="field-error" id="emailErr">Please enter a valid email.</div>
+            </div>
+            <div class="form-group">
+              <label for="fsubject">Subject *</label>
+              <input type="text" id="fsubject" placeholder="Project Inquiry" />
+              <div class="field-error" id="subjectErr">Please enter a subject.</div>
+            </div>
+            <div class="form-group">
+              <label for="fmessage">Message *</label>
+              <textarea id="fmessage" placeholder="Tell me about your project..."></textarea>
+              <div class="field-error" id="messageErr">Message must be at least 10 characters.</div>
+            </div>
+            <button class="form-submit" id="formSubmit" onclick="handleSubmit()">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out. I'll get back to you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">Aazmir<span>.</span>dev</div>
+        <p>Building fast, beautiful, and responsive web experiences - one component at a time.</p>
+        <div class="footer-socials-row">
+          <a href="#" class="footer-social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="footer-social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="footer-social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">React Apps</a></li>
+          <li><a href="#services">Tailwind CSS</a></li>
+          <li><a href="#services">Responsive Design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><a href="mailto:aazmirrashid122@gmail.com">aazmirrashid122@gmail.com</a></li>
+          <li><a href="tel:+923318914343">0331-8914343</a></li>
+          <li><a href="#contact">Karachi, Pakistan</a></li>
+          <li><a href="#contact">Hire Me</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2025 Aazmir.dev</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<a href="#" class="back-top" id="backTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</a>
+<script>
+/* --- Cursor Glow --- */
+const glow = document.getElementById('cursor-glow');
+document.addEventListener('mousemove', e => {
+  glow.style.left = e.clientX + 'px';
+  glow.style.top  = e.clientY + 'px';
+});
+/* --- Scroll Progress Bar --- */
+const progressBar = document.getElementById('progress-bar');
+window.addEventListener('scroll', () => {
+  const scrolled = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+  progressBar.style.width = scrolled + '%';
+});
+/* --- Navbar & Back-to-Top --- */
+const navbar = document.getElementById('navbar');
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 20);
+  backTop.classList.toggle('show', window.scrollY > 400);
+});
+/* --- Hamburger Menu --- */
+const ham = document.getElementById('hamburger');
+const mob = document.getElementById('mobileMenu');
+ham.addEventListener('click', () => {
+  ham.classList.toggle('open');
+  mob.classList.toggle('open');
+  document.body.style.overflow = mob.classList.contains('open') ? 'hidden' : '';
+});
+document.querySelectorAll('.mobile-link').forEach(a => {
+  a.addEventListener('click', () => {
+    ham.classList.remove('open');
+    mob.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+/* --- Typed Text Effect --- */
+const roles = ['Frontend Developer','React.js Developer','HTML & CSS Specialist','JavaScript Developer'];
+let ri = 0, ci = 0, deleting = false;
+const typedEl = document.getElementById('typed-text');
+function typeLoop() {
+  const cur = roles[ri];
+  if (!deleting) {
+    typedEl.textContent = cur.slice(0, ++ci);
+    if (ci === cur.length) { deleting = true; setTimeout(typeLoop, 1800); return; }
+  } else {
+    typedEl.textContent = cur.slice(0, --ci);
+    if (ci === 0) { deleting = false; ri = (ri + 1) % roles.length; }
+  }
+  setTimeout(typeLoop, deleting ? 55 : 90);
+}
+typeLoop();
+/* --- Skills Data --- */
+const skills = [
+  { name: 'HTML5', faClass: 'fab fa-html5', color: '#e34f26', pct: 90 },
+  { name: 'CSS3', faClass: 'fab fa-css3-alt', color: '#1572b6', pct: 85 },
+  { name: 'JavaScript', faClass: 'fab fa-js', color: '#f7df1e', pct: 75 },
+  { name: 'React.js', faClass: 'fab fa-react', color: '#61dafb', pct: 35 },
+  { name: 'Tailwind CSS', faClass: 'fab fa-css3', color: '#38bdf8', pct: 28 },
+];
+const skillsGrid = document.getElementById('skillsGrid');
+skills.forEach((s, i) => {
+  const card = document.createElement('div');
+  card.className = 'skill-card reveal';
+  card.style.transitionDelay = (i * 0.1) + 's';
+  card.innerHTML =
+    '<span class="skill-icon" style="color:' + s.color + '"><i class="' + s.faClass + '"></i></span>' +
+    '<div class="skill-name">' + s.name + '</div>' +
+    '<div class="skill-bar-wrap"><div class="skill-bar" data-pct="' + s.pct + '"></div></div>' +
+    '<div class="skill-pct">' + s.pct + '%</div>';
+  skillsGrid.appendChild(card);
+});
+/* ─── Projects Data ─── */
+const NEEZ_LOGO = 'data:image/png;base64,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';
+const projects = [
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#0e2240,#0e1420)',
+    title: 'ShopEasy — E-Commerce UI', category: 'ui',
+    tags: ['HTML','CSS','JavaScript'],
+    desc: 'A fully responsive e-commerce storefront with product cards, cart UI, and smooth hover animations.',
+    stars: 124, demo: '#', code: '#'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#0d2030,#0e1420)',
+    title: 'TaskBoard — React App', category: 'react',
+    tags: ['React.js','CSS Modules','Hooks'],
+    desc: 'A drag-and-drop task manager built in React with local state management and dynamic rendering.',
+    stars: 87, demo: '#', code: '#'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#1a0e30,#0e1420)',
+    title: 'Portfolio Website', category: 'ui',
+    tags: ['HTML','CSS','JavaScript'],
+    desc: 'A sleek personal portfolio with smooth scroll animations, dark theme, and mobile-first layout.',
+    stars: 210, demo: '#', code: '#'
+  },
+  {
+    logo: NEEZ_LOGO,
+    bg: 'linear-gradient(135deg,#062010,#0a2e1a,#0e1420)',
+    title: 'Neez and Co. — Brand Website', category: 'ui',
+    tags: ['HTML','CSS','JavaScript'],
+    desc: 'A vibrant brand website for Neez and Co. featuring a fresh green identity, smooth animations, responsive layout, and polished UI that brings the brand to life.',
+    stars: 47, demo: 'https://aazmir09.github.io/Neez-and-co./', code: 'https://github.com/aazmir09/Neez-and-co.'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#201408,#0e1420)',
+    title: 'FoodOrder — Landing Page', category: 'ui',
+    tags: ['HTML','Tailwind CSS','JS'],
+    desc: 'A modern food delivery landing page with hero section, menu cards, and order CTA using Tailwind.',
+    stars: 65, demo: '#', code: '#'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#081a20,#0e1420)',
+    title: 'WeatherNow — Web App', category: 'web',
+    tags: ['JavaScript','CSS3','API'],
+    desc: 'A weather app using a public API with real-time data, animated icons, and location search.',
+    stars: 98, demo: '#', code: '#'
+  },
+  {
+    emoji: '', bg: 'linear-gradient(135deg,#0a1a10,#0e1420)',
+    title: 'QuizApp — React', category: 'react',
+    tags: ['React.js','useState','CSS'],
+    desc: 'An interactive quiz application built with React hooks, score tracking, and animated transitions.',
+    stars: 73, demo: '#', code: '#'
+  },
+];
+const projectsGrid = document.getElementById('projectsGrid');
+function renderProjects(filter) {
+  projectsGrid.innerHTML = '';
+  projects
+    .filter(p => filter === 'all' || p.category === filter)
+    .forEach((p, i) => {
+      const card = document.createElement('div');
+      card.className = 'project-card reveal';
+      card.style.transitionDelay = (i * 0.1) + 's';
+      const thumbContent = p.logo
+        ? '<img src="' + p.logo + '" alt="' + p.title + ' logo" style="position:relative;z-index:1;width:160px;height:160px;object-fit:contain;border-radius:18px;">'
+        : '<span style="position:relative;z-index:1;font-size:3.5rem">' + p.emoji + '</span>';
+      const tagsHtml = p.tags.map(t => '<span class="project-tag">' + t + '</span>').join('');
+      card.innerHTML =
+        '<div class="project-thumb" style="background:' + p.bg + '">' +
+          thumbContent +
+          '<div class="overlay">' +
+            '<a href="' + p.demo + '" class="overlay-btn" title="Live Demo" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i></a>' +
+            '<a href="' + p.code + '" class="overlay-btn" title="Source Code" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>' +
+          '</div>' +
+        '</div>' +
+        '<div class="project-body">' +
+          '<div class="project-tags">' + tagsHtml + '</div>' +
+          '<div class="project-title">' + p.title + '</div>' +
+          '<p class="project-desc">' + p.desc + '</p>' +
+        '</div>' +
+        '<div class="project-footer">' +
+          '<div class="project-links">' +
+            '<a href="' + p.demo + '" class="proj-link" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Demo</a>' +
+            '<a href="' + p.code + '" class="proj-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>' +
+          '</div>' +
+          '<div class="project-stars"><i class="fas fa-star"></i> ' + p.stars + '</div>' +
+        '</div>';
+      projectsGrid.appendChild(card);
+    });
+  observeReveal();
+}
+renderProjects('all');
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    renderProjects(tab.dataset.filter);
+  });
+});
+
+/* --- Services Data --- */
+const services = [
+  { iconPre: 'fas', icon: 'fa-laptop-code', title: 'Web Development',
+    desc: 'Clean, fast, and responsive websites built from scratch using HTML, CSS, and JavaScript.',
+    items: ['Semantic HTML5 markup', 'Custom CSS & animations', 'Vanilla JS interactivity'] },
+  { iconPre: 'fab', icon: 'fa-react', title: 'React Development',
+    desc: 'Scalable single-page applications using React.js with reusable component architecture.',
+    items: ['Component-based UI', 'React Hooks & state', 'API integration'] },
+  { iconPre: 'fas', icon: 'fa-wind', title: 'Tailwind CSS Styling',
+    desc: 'Rapid utility-first styling with Tailwind CSS for consistent, clean designs.',
+    items: ['Utility class layouts', 'Custom design tokens', 'Dark mode support'] },
+  { iconPre: 'fas', icon: 'fa-code-branch', title: 'Code Review & Help',
+    desc: 'Peer code review, debugging, and mentoring for beginner to intermediate developers.',
+    items: ['Bug fixing & debugging', 'Code optimization', 'Best practices guidance'] },
+  { iconPre: 'fas', icon: 'fa-mobile-alt', title: 'Responsive Design',
+    desc: 'Mobile-first layouts that look pixel-perfect on phones, tablets, and desktops.',
+    items: ['Flexbox & CSS Grid', 'Media queries', 'Cross-browser testing'] },
+];
+const servicesGrid = document.getElementById('servicesGrid');
+services.forEach((s, i) => {
+  const card = document.createElement('div');
+  card.className = 'service-card reveal';
+  card.style.transitionDelay = (i * 0.1) + 's';
+  card.innerHTML =
+    '<div class="service-icon"><i class="' + s.iconPre + ' ' + s.icon + '"></i></div>' +
+    '<div class="service-title">' + s.title + '</div>' +
+    '<p class="service-desc">' + s.desc + '</p>' +
+    '<ul class="service-list">' + s.items.map(it => '<li>' + it + '</li>').join('') + '</ul>';
+  servicesGrid.appendChild(card);
+});
+/* --- Testimonials Data --- */
+const testimonials = [
+  { stars: 5, initials: 'SA', text: 'Aazmir delivered a stunning landing page for our startup. The attention to detail and responsiveness were exactly what we needed. Will definitely hire again!', name: 'Shayan Asif', role: 'Startup Founder, Techwon' },
+  { stars: 5, initials: 'MR', text: 'The React dashboard Aazmir built for us is incredibly smooth and well-structured. Clean code, great communication, and delivered on time.', name: 'Mohammed Raza', role: 'Product Manager, DataFlow' },
+  { stars: 5, initials: 'SA', text: 'Aazmir redesigned our company website and the result was phenomenal. Modern, fast, and works perfectly on mobile. Highly recommended!', name: 'Sameer Ahmed', role: 'Marketing Director, BrightBrand' },
+];
+const testimonialsGrid = document.getElementById('testimonialsGrid');
+testimonials.forEach((t, i) => {
+  const card = document.createElement('div');
+  card.className = 'testimonial-card reveal';
+  card.style.transitionDelay = (i * 0.15) + 's';
+  card.innerHTML =
+    '<div class="testimonial-stars">' + '★'.repeat(t.stars) + '</div>' +
+    '<p class="testimonial-text">"' + t.text + '"</p>' +
+    '<div class="testimonial-author">' +
+      '<div class="testimonial-avatar">' + t.initials + '</div>' +
+      '<div><div class="testimonial-name">' + t.name + '</div><div class="testimonial-role">' + t.role + '</div></div>' +
+    '</div>';
+  testimonialsGrid.appendChild(card);
+});
+/* --- Intersection Observer --- */
+function observeReveal() {
+  const els = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        const bar = e.target.querySelector('.skill-bar');
+        if (bar) bar.style.width = bar.dataset.pct + '%';
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  els.forEach(el => obs.observe(el));
+}
+observeReveal();
+/* --- Form Validation --- */
+function validateField(id, errId, checkFn) {
+  const el = document.getElementById(id);
+  const err = document.getElementById(errId);
+  const ok = checkFn(el.value.trim());
+  el.classList.toggle('error', !ok);
+  err.classList.toggle('show', !ok);
+  return ok;
+}
+function handleSubmit() {
+  const v1 = validateField('fname', 'fnameErr', v => v.length > 0);
+  const v2 = validateField('femail', 'emailErr', v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+  const v3 = validateField('fsubject', 'subjectErr', v => v.length > 2);
+  const v4 = validateField('fmessage', 'messageErr', v => v.length >= 10);
+  if (v1 && v2 && v3 && v4) {
+    const btn = document.getElementById('formSubmit');
+    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+    btn.disabled = true;
+    setTimeout(() => {
+      document.getElementById('formInner').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    }, 1800);
+  }
+}
+['fname','femail','fsubject','fmessage'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener('input', () => el.classList.remove('error'));
+});
+</script>
+</body>
+</html>
 <nav id="navbar">
   <div class="nav-logo">Aazmir<span>.</span>dev</div>
   <ul class="nav-links">
